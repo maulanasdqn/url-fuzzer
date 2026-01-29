@@ -1,0 +1,12 @@
+[package]
+name = "uf-fuzzer"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+uf-errors = { workspace = true }
+uf-types = { workspace = true }
+tokio = { workspace = true }
+reqwest = { workspace = true }
+async-trait = { workspace = true }
+futures = { workspace = true }

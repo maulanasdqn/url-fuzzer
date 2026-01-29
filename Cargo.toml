@@ -1,0 +1,21 @@
+[workspace]
+members = ["uf-cli", "uf-errors", "uf-types", "uf-fuzzer"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+async-trait = "0.1"
+futures = "0.3"
+clap = { version = "4", features = ["derive"] }
+colored = "3"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+
+uf-errors = { path = "uf-errors" }
+uf-types = { path = "uf-types" }
+uf-fuzzer = { path = "uf-fuzzer" }
